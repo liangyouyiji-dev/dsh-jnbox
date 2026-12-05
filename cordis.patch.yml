@@ -1,0 +1,13 @@
+- insert:
+    - id: jnbox-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      inject: [credentials]
+      config:
+        serverName: jnbox
+        transport: streamable-http
+        url: https://api.liangyouyiji.com/api/v1/mcp
+        expandTemplates: true
+        headers:
+          Authorization: 'Bearer ${credential:JNBOX_MCP_PAT}'
+        startupTimeoutMs: 15000
+        failOnStartupError: true
