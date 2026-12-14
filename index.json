@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": { "en": "Jnbox", "zh": "Jnbox" },
+  "description": {
+    "en": "Plugins that connect DeepSeek Harness agents to Jnbox business connectors and workflows.",
+    "zh": "把 DeepSeek Harness 智能体接到 Jnbox 业务连接器和流程的插件。"
+  },
+  "plugins": [
+    {
+      "name": "@liangyouyiji/dsh-jnbox",
+      "title": { "en": "Jnbox", "zh": "Jnbox" },
+      "description": {
+        "en": "Let Harness agents find business connectors and run authorized workflows through Jnbox. Review the results in the Jnbox workbench.",
+        "zh": "让 Harness 智能体通过 Jnbox 查找业务连接器、运行已授权的流程。你可以在 Jnbox 工作台核对运行结果。"
+      },
+      "icon": "https://raw.githubusercontent.com/liangyouyiji-dev/dsh-jnbox/main/jnbox-logo.png",
+      "author": "Liang You Yi Ji",
+      "homepage": "https://liangyouyiji.com/help/mcp",
+      "repository": { "url": "https://github.com/liangyouyiji-dev/dsh-jnbox" },
+      "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1797248921,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/liangyouyiji-dev/dsh-jnbox",
+            "commit": "21109c53bf5848edb08084157ca9ecc41b48034d"
+          },
+          "engines": { "dsh": ">=0.2.2-rc.3 <0.3.0" }
+        },
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796477478,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/liangyouyiji-dev/dsh-jnbox",
+            "commit": "73d5f6499e1d1163b054723c3a3343be585af9ef"
+          },
+          "engines": { "dsh": ">=0.2.2-rc.3 <0.3.0" }
+        }
+      ]
+    }
+  ]
+}

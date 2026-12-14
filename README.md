@@ -13,6 +13,19 @@ Jnbox lets Harness agents find business connectors and run authorized workflows.
 
 插件启用后通过 HTTPS 连接 `https://api.liangyouyiji.com/api/v1/mcp`。工具范围由 Jnbox 工作区、令牌权限及服务端的工具设置决定。遇到连接错误时，检查令牌工作区、`mcp:tools` 权限和到期时间。停用时可以在 Harness 关闭插件，并在 Jnbox 工作台撤销专用令牌。
 
+## 在插件市场（发现）中安装
+
+DSH 不自带公共插件市场；「发现」来自实验性插件索引，本仓库根目录的 [`index.json`](index.json) 就是本插件的索引。
+
+1. 打开 Harness 的「插件」→「实验性插件」，启用「自定义插件索引」，插件页会出现「发现」。
+2. 在「发现」中选择「添加索引源」，填入 `https://github.com/liangyouyiji-dev/dsh-jnbox`。
+3. 搜索 Jnbox，打开条目并安装推荐版本。安装会固定到 Git commit，之后索引更新时卡片会显示「更新」。
+4. 首次使用仍需按上文配置 `JNBOX_MCP_PAT`。
+
 ## Setup
 
 Create a dedicated Jnbox personal access token with `mcp:tools` for your chosen workspace, save it to your local Harness credentials as `JNBOX_MCP_PAT`, and install this repository from the Harness plugin page. Start a new session and ask the agent to find Feishu connectors through Jnbox MCP and return their names and IDs. This lookup requires no Feishu account. [Jnbox MCP guide](https://liangyouyiji.com/help/mcp)
+
+## Install from the plugin index
+
+DeepSeek Harness ships no public plugin index. Enable the experimental **Custom plugin indexes** bundle, add `https://github.com/liangyouyiji-dev/dsh-jnbox` as an index source in **Discover**, then install Jnbox. The repository root `index.json` lists each version pinned to a Git commit.
