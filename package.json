@@ -1,6 +1,6 @@
 {
   "name": "@liangyouyiji/dsh-jnbox",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Let DeepSeek Harness agents find business connectors and run authorized workflows through Jnbox.",
   "author": "Liang You Yi Ji",
   "license": "UNLICENSED",

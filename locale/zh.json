@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "锦囊匣 Jnbox",
-    "description": "让 Harness 智能体通过锦囊匣查找业务连接器、运行已授权的流程。你可以在锦囊匣工作台核对运行结果。"
+    "title": "Jnbox",
+    "description": "让 Harness 智能体通过 Jnbox 查找业务连接器、运行已授权的流程。你可以在 Jnbox 工作台核对运行结果。"
   }
 }
