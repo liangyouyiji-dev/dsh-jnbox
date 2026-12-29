@@ -1,6 +1,6 @@
 {
   "name": "@liangyouyiji/dsh-jnbox",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Let DeepSeek Harness agents find business connectors and run authorized workflows through Jnbox.",
   "author": "Liang You Yi Ji",
   "license": "UNLICENSED",
@@ -11,7 +11,7 @@
   },
   "keywords": ["dsh-plugin", "mcp", "jnbox", "workflow-automation"],
   "engines": {
-    "dsh": ">=0.2.2-rc.3 <0.3.0"
+    "dsh": "^0.4.0-rc.1"
   },
   "files": ["cordis.patch.yml", "locale/", "jnbox-logo.png"],
   "exports": {
