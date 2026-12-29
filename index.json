@@ -19,6 +19,16 @@
       "repository": { "url": "https://github.com/liangyouyiji-dev/dsh-jnbox" },
       "versions": [
         {
+          "version": "0.2.1",
+          "publishTimestamp": 1798553159,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/liangyouyiji-dev/dsh-jnbox",
+            "commit": "07b7f380d057b28922045c21259ca85d62aafbf5"
+          },
+          "engines": { "dsh": "^0.4.0-rc.1" }
+        },
+        {
           "version": "0.2.0",
           "publishTimestamp": 1797248921,
           "source": {
